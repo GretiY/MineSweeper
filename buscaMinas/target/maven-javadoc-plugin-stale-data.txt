@@ -1,0 +1,46 @@
+-J-Duser.language=
+-J-Duser.country=
+@options
+@packages
+--no-fonts
+-classpath
+'C:/Users/darew/.m2/repository/ilerna/logminas/1.0-SNAPSHOT/logminas-1.0-SNAPSHOT.jar'
+-encoding
+'UTF-8'
+-protected
+--release
+17
+-sourcepath
+'C:/Users/darew/Documents/NetBeansProjects/buscaMinas/src/main/java'
+-author
+-bottom
+'Copyright &#169; 2026. All rights reserved.'
+-charset
+'UTF-8'
+-d
+'C:/Users/darew/Documents/NetBeansProjects/buscaMinas/target/reports/apidocs'
+-docencoding
+'UTF-8'
+-doctitle
+'buscaMinas 1.0-SNAPSHOT API'
+-use
+-version
+-windowtitle
+'buscaMinas 1.0-SNAPSHOT API'
+ilerna.buscaminas
+C:\Users\darew\.m2\repository\ilerna\logminas\1.0-SNAPSHOT\logminas-1.0-SNAPSHOT.jar = 1761920512705
+C:\Users\darew\Documents\NetBeansProjects\buscaMinas\src\main\java = 1762168588931
+C:\Users\darew\Documents\NetBeansProjects\buscaMinas\target\reports\apidocs\allclasses-index.html = 1771409924285
+C:\Users\darew\Documents\NetBeansProjects\buscaMinas\target\reports\apidocs\allpackages-index.html = 1771409924288
+C:\Users\darew\Documents\NetBeansProjects\buscaMinas\target\reports\apidocs\element-list = 1771409924162
+C:\Users\darew\Documents\NetBeansProjects\buscaMinas\target\reports\apidocs\help-doc.html = 1771409924315
+C:\Users\darew\Documents\NetBeansProjects\buscaMinas\target\reports\apidocs\index-all.html = 1771409924303
+C:\Users\darew\Documents\NetBeansProjects\buscaMinas\target\reports\apidocs\index.html = 1771409924310
+C:\Users\darew\Documents\NetBeansProjects\buscaMinas\target\reports\apidocs\member-search-index.js = 1771409924293
+C:\Users\darew\Documents\NetBeansProjects\buscaMinas\target\reports\apidocs\module-search-index.js = 1771409924289
+C:\Users\darew\Documents\NetBeansProjects\buscaMinas\target\reports\apidocs\overview-tree.html = 1771409924267
+C:\Users\darew\Documents\NetBeansProjects\buscaMinas\target\reports\apidocs\package-search-index.js = 1771409924290
+C:\Users\darew\Documents\NetBeansProjects\buscaMinas\target\reports\apidocs\search.html = 1771409924306
+C:\Users\darew\Documents\NetBeansProjects\buscaMinas\target\reports\apidocs\serialized-form.html = 1771409924236
+C:\Users\darew\Documents\NetBeansProjects\buscaMinas\target\reports\apidocs\tag-search-index.js = 1771409924293
+C:\Users\darew\Documents\NetBeansProjects\buscaMinas\target\reports\apidocs\type-search-index.js = 1771409924291
